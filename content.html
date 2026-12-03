@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="content.css">
+    <title>Gamer Zone</title>
+</head>
+<body>
+    <header class="navbar">
+        <div class="brand">GAMER ZONE</div>
+        <div class="nav-right">
+            <span id="platform-badge" class="platform-badge"></span>
+            <span id="clock" class="clock"></span>
+            <span id="user-greeting" class="user-greeting"></span>
+            <button id="logout-btn" class="logout-btn">LOG OUT</button>
+        </div>
+    </header>
+
+    <main class="content">
+        <section class="hero">
+            <h1>Welcome, <span id="hero-username"></span></h1>
+            <p class="hero-subtitle">Your battlestation is ready. Dive into the content below.</p>
+        </section>
+
+        <section class="stats">
+            <div class="stat">
+                <span class="stat-value" data-target="42">0</span>
+                <span class="stat-label">Level</span>
+            </div>
+            <div class="stat">
+                <span class="stat-value" data-target="12480">0</span>
+                <span class="stat-label">XP</span>
+            </div>
+            <div class="stat">
+                <span class="stat-value" data-target="156">0</span>
+                <span class="stat-label">Global Rank</span>
+            </div>
+            <div class="stat">
+                <span class="stat-value" data-target="318">0</span>
+                <span class="stat-label">Wins</span>
+            </div>
+            <div class="stat">
+                <span class="stat-value" id="online-count">0</span>
+                <span class="stat-label">Online Players</span>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2 class="section-title">Featured Games</h2>
+            <p class="section-hint">Click a game to favorite it.</p>
+            <div class="game-grid" id="game-grid">
+                <div class="game-card" data-game="cs2">
+                    <div class="game-art">CS2</div>
+                    <p>Counter-Strike 2</p>
+                    <button class="fav-btn">&#9734;</button>
+                </div>
+                <div class="game-card" data-game="valorant">
+                    <div class="game-art">VAL</div>
+                    <p>Valorant</p>
+                    <button class="fav-btn">&#9734;</button>
+                </div>
+                <div class="game-card" data-game="lol">
+                    <div class="game-art">LOL</div>
+                    <p>League of Legends</p>
+                    <button class="fav-btn">&#9734;</button>
+                </div>
+                <div class="game-card" data-game="fortnite">
+                    <div class="game-art">FN</div>
+                    <p>Fortnite</p>
+                    <button class="fav-btn">&#9734;</button>
+                </div>
+                <div class="game-card" data-game="minecraft">
+                    <div class="game-art">MC</div>
+                    <p>Minecraft</p>
+                    <button class="fav-btn">&#9734;</button>
+                </div>
+                <div class="game-card" data-game="apex">
+                    <div class="game-art">APEX</div>
+                    <p>Apex Legends</p>
+                    <button class="fav-btn">&#9734;</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2 class="section-title">Leaderboard</h2>
+            <div class="leaderboard-controls">
+                <button class="tab-btn active" data-view="top">Top</button>
+                <button class="tab-btn" data-view="az">A-Z</button>
+            </div>
+            <div class="leaderboard-chart" id="leaderboard-chart"></div>
+        </section>
+
+        <section class="section">
+            <h2 class="section-title">Upcoming Tournaments</h2>
+            <div class="panel">
+                <ul class="tournaments">
+                    <li>
+                        <span class="t-date">DEC 05</span>
+                        <div class="t-info">
+                            <strong>Winter Showdown</strong>
+                            <span>Counter-Strike 2 &middot; $5,000</span>
+                        </div>
+                        <button class="register-btn">Register</button>
+                    </li>
+                    <li>
+                        <span class="t-date">DEC 12</span>
+                        <div class="t-info">
+                            <strong>Rift Clash</strong>
+                            <span>Valorant &middot; $3,000</span>
+                        </div>
+                        <button class="register-btn">Register</button>
+                    </li>
+                    <li>
+                        <span class="t-date">DEC 20</span>
+                        <div class="t-info">
+                            <strong>Holiday Royale</strong>
+                            <span>Fortnite &middot; $7,500</span>
+                        </div>
+                        <button class="register-btn">Register</button>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2 class="section-title">Latest News</h2>
+            <div class="news-list" id="news-list">
+                <article class="news-item">
+                    <h3>New Season Drops With Major Balance Patch</h3>
+                    <p>The latest update reworks three fan-favorite characters and adds a brand-new map.</p>
+                    <div class="news-details">
+                        <p>Patch 2.4 introduces sweeping changes across all modes. The reworked abilities for Viper, Jett, and Kael bring fresh strategies to the meta, while the new "Harbor District" map adds tight corridors and vertical sightlines perfect for aggressive play.</p>
+                        <p>Ranked placements reset at the start of the season, and a new rewards track offers exclusive weapon skins, sprays, and a limited-time animated player card for those who complete all weekly challenges.</p>
+                    </div>
+                    <div class="news-footer">
+                        <span class="news-meta">2 hours ago</span>
+                        <button class="like-btn">&#9829; <span class="like-count">0</span></button>
+                    </div>
+                </article>
+                <article class="news-item">
+                    <h3>Community Tournament Finals Set for This Weekend</h3>
+                    <p>Sixteen teams battle it out live for the championship title and prize pool.</p>
+                    <div class="news-details">
+                        <p>The bracket is locked and the stage is set. After three weeks of qualifiers, the top sixteen teams face off in a double-elimination bracket broadcast live on all major streaming platforms.</p>
+                        <p>The grand finals kick off Sunday at 3 PM EST, with a $50,000 prize pool on the line. Fans can vote for the MVP award and earn in-game rewards just for watching the stream.</p>
+                    </div>
+                    <div class="news-footer">
+                        <span class="news-meta">Yesterday</span>
+                        <button class="like-btn">&#9829; <span class="like-count">0</span></button>
+                    </div>
+                </article>
+                <article class="news-item">
+                    <h3>Exclusive Skin Bundle Available for a Limited Time</h3>
+                    <p>Grab the new limited-edition cosmetics before they leave the shop.</p>
+                    <div class="news-details">
+                        <p>The "Neon Horizon" bundle drops today, featuring five weapon skins, a character outfit, and a matching emotes pack. Every skin includes three color variants and a reactive effect that intensifies with eliminations.</p>
+                        <p>The bundle is available for two weeks only and won't return to the store once it leaves. Bundle owners also unlock an exclusive animated banner to show off in their profile.</p>
+                    </div>
+                    <div class="news-footer">
+                        <span class="news-meta">3 days ago</span>
+                        <button class="like-btn">&#9829; <span class="like-count">0</span></button>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="grid">
+            <div class="card">
+                <h2>Loadouts</h2>
+                <p>Community-tested builds and settings for your favorite games.</p>
+            </div>
+            <div class="card">
+                <h2>Patch Notes</h2>
+                <p>Stay ahead with the latest balance changes and fixes.</p>
+            </div>
+            <div class="card">
+                <h2>Clan</h2>
+                <p>Team up with friends and coordinate your next session.</p>
+            </div>
+        </section>
+    </main>
+
+    <script src="content.js"></script>
+</body>
+</html>

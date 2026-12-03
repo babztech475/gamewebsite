@@ -1,0 +1,505 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #000000;
+    color: #ffffff;
+    min-height: 100vh;
+    background-image:
+        radial-gradient(circle at 15% 15%, rgba(255, 0, 0, 0.15) 0%, transparent 50%),
+        radial-gradient(circle at 85% 85%, rgba(0, 255, 255, 0.1) 0%, transparent 50%);
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 18px 30px;
+    background: #111111;
+    border-bottom: 1px solid #2a2a2a;
+}
+
+.brand {
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: #ff0000;
+}
+
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.user-greeting {
+    color: #cccccc;
+    font-size: 14px;
+}
+
+.clock {
+    color: #888888;
+    font-size: 13px;
+    font-variant-numeric: tabular-nums;
+}
+
+.platform-badge {
+    background: #000000;
+    border: 1px solid #333333;
+    border-radius: 20px;
+    padding: 4px 12px;
+    font-size: 12px;
+    letter-spacing: 1px;
+    color: #ff0000;
+}
+
+.logout-btn {
+    padding: 9px 18px;
+    background: transparent;
+    border: 1px solid #ff0000;
+    border-radius: 6px;
+    color: #ff0000;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: background 0.2s, color 0.2s;
+}
+
+.logout-btn:hover {
+    background: #ff0000;
+    color: #ffffff;
+}
+
+.content {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+.hero {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.hero h1 {
+    font-size: 34px;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.hero h1 span {
+    color: #ff0000;
+}
+
+.hero-subtitle {
+    color: #888888;
+    font-size: 15px;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 16px;
+    margin-bottom: 40px;
+}
+
+.stat {
+    background: #111111;
+    border: 1px solid #2a2a2a;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+}
+
+.stat-value {
+    display: block;
+    font-size: 26px;
+    font-weight: 700;
+    color: #ff0000;
+}
+
+.stat-label {
+    display: block;
+    font-size: 12px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #888888;
+    margin-top: 6px;
+}
+
+.section {
+    margin-bottom: 40px;
+}
+
+.section-title {
+    font-size: 20px;
+    letter-spacing: 1px;
+    color: #ffffff;
+    margin-bottom: 16px;
+    border-left: 4px solid #ff0000;
+    padding-left: 12px;
+}
+
+.game-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 16px;
+}
+
+.game-card {
+    position: relative;
+    background: #111111;
+    border: 1px solid #2a2a2a;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    transition: border-color 0.2s, transform 0.2s;
+}
+
+.game-card:hover {
+    border-color: #ff0000;
+    transform: translateY(-4px);
+}
+
+.game-card.favorite {
+    border-color: #ff0000;
+    box-shadow: 0 0 16px rgba(255, 0, 0, 0.25);
+}
+
+.game-art {
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: #ff0000;
+    margin-bottom: 10px;
+}
+
+.game-card p {
+    color: #aaaaaa;
+    font-size: 13px;
+}
+
+.fav-btn {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: transparent;
+    border: none;
+    color: #888888;
+    font-size: 22px;
+    cursor: pointer;
+    line-height: 1;
+    transition: color 0.2s, transform 0.1s;
+}
+
+.fav-btn:hover {
+    transform: scale(1.2);
+}
+
+.fav-btn.active {
+    color: #ff0000;
+}
+
+.section-hint {
+    color: #666666;
+    font-size: 12px;
+    margin-bottom: 12px;
+}
+
+.two-col {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.panel {
+    background: #111111;
+    border: 1px solid #2a2a2a;
+    border-radius: 10px;
+    padding: 24px;
+}
+
+.panel .section-title {
+    margin-bottom: 20px;
+}
+
+.leaderboard-controls {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 16px;
+}
+
+.tab-btn {
+    padding: 8px 22px;
+    background: #000000;
+    border: 1px solid #333333;
+    border-radius: 6px;
+    color: #888888;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: border-color 0.2s, color 0.2s;
+}
+
+.tab-btn.active,
+.tab-btn:hover {
+    border-color: #ff0000;
+    color: #ff0000;
+}
+
+.leaderboard-chart {
+    background: #111111;
+    border: 1px solid #2a2a2a;
+    border-radius: 10px;
+    padding: 16px 20px;
+}
+
+.lb-row {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 10px 0;
+    border-bottom: 1px solid #1f1f1f;
+}
+
+.lb-row:last-child {
+    border-bottom: none;
+}
+
+.lb-rank {
+    width: 30px;
+    color: #888888;
+    font-weight: 700;
+    font-size: 14px;
+}
+
+.lb-rank.top {
+    color: #ff0000;
+}
+
+.lb-name {
+    width: 150px;
+    color: #dddddd;
+    font-size: 14px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.lb-platform {
+    width: 110px;
+    font-size: 12px;
+    color: #666666;
+}
+
+.lb-bar-wrap {
+    flex: 1;
+    background: #000000;
+    border-radius: 6px;
+    height: 12px;
+    overflow: hidden;
+}
+
+.lb-bar {
+    display: block;
+    height: 100%;
+    background: linear-gradient(90deg, #ff0000, #cc0000);
+    border-radius: 6px;
+    transition: width 0.4s ease;
+}
+
+.lb-score {
+    width: 70px;
+    text-align: right;
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+}
+
+.tournaments {
+    list-style: none;
+}
+
+.tournaments li {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 12px 0;
+    border-bottom: 1px solid #1f1f1f;
+}
+
+.tournaments li:last-child {
+    border-bottom: none;
+}
+
+.t-date {
+    background: #000000;
+    border: 1px solid #333333;
+    border-radius: 6px;
+    padding: 6px 10px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: #ff0000;
+    white-space: nowrap;
+}
+
+.t-info strong {
+    display: block;
+    font-size: 14px;
+    color: #ffffff;
+}
+
+.t-info span {
+    font-size: 12px;
+    color: #888888;
+}
+
+.register-btn {
+    margin-left: auto;
+    padding: 7px 14px;
+    background: transparent;
+    border: 1px solid #ff0000;
+    border-radius: 6px;
+    color: #ff0000;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: background 0.2s, color 0.2s;
+}
+
+.register-btn:hover {
+    background: #ff0000;
+    color: #ffffff;
+}
+
+.register-btn.registered {
+    background: #ff0000;
+    color: #ffffff;
+}
+
+.news-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.news-item {
+    background: #111111;
+    border: 1px solid #2a2a2a;
+    border-radius: 10px;
+    padding: 20px 24px;
+    transition: border-color 0.2s;
+    cursor: pointer;
+}
+
+.news-item:hover {
+    border-color: #ff0000;
+}
+
+.news-item h3 {
+    font-size: 16px;
+    color: #ffffff;
+    margin-bottom: 6px;
+}
+
+.news-item p {
+    font-size: 14px;
+    color: #aaaaaa;
+    line-height: 1.6;
+    margin-bottom: 10px;
+}
+
+.news-details {
+    display: none;
+    border-top: 1px solid #1f1f1f;
+    margin-top: 14px;
+    padding-top: 14px;
+}
+
+.news-item.open .news-details {
+    display: block;
+}
+
+.news-meta {
+    font-size: 12px;
+    color: #ff0000;
+}
+
+.news-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.like-btn {
+    background: transparent;
+    border: 1px solid #333333;
+    border-radius: 6px;
+    padding: 5px 12px;
+    color: #888888;
+    font-size: 13px;
+    cursor: pointer;
+    transition: border-color 0.2s, color 0.2s;
+}
+
+.like-btn:hover {
+    border-color: #ff0000;
+    color: #ff0000;
+}
+
+.like-btn.liked {
+    border-color: #ff0000;
+    color: #ff0000;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #111111;
+    border: 1px solid #2a2a2a;
+    border-radius: 10px;
+    padding: 24px;
+    transition: border-color 0.2s, transform 0.2s;
+}
+
+.card:hover {
+    border-color: #ff0000;
+    transform: translateY(-4px);
+}
+
+.card h2 {
+    font-size: 18px;
+    letter-spacing: 1px;
+    color: #ff0000;
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #aaaaaa;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+@media (max-width: 600px) {
+    .lb-name {
+        width: 90px;
+    }
+
+    .lb-platform {
+        display: none;
+    }
+}
